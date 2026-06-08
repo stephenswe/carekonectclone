@@ -1,0 +1,165 @@
+/* styling for the body */
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'ui-sans-serif', system-ui, sans-serif;
+}
+
+/* The header section */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'ui-sans-serif', system-ui, sans-serif;
+    font-weight: 500;
+    position: relative;
+}
+
+
+/*logo sizing */
+#logo{
+    width: 10rem;
+    height:1.3rem;
+}
+
+/* nav-menu wraps both the nav links and the buttons */
+.nav-menu{
+    display: flex;
+    align-items: center;
+    gap: 10rem;
+}
+
+nav{
+    display: flex;
+    gap: 12rem;
+}
+
+a{
+    text-decoration: none;
+    color: #979b98;
+}
+ /* styling the header button container */
+.header-button{
+    display: flex;
+    gap: 4rem
+}
+
+/* styling the header button itself */
+button{
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    border: 0.2px solid;
+    background-color: white;
+    color: #206e30;
+    cursor: pointer;
+}
+
+/* first section of the main/body of the website */
+
+.first-section{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.9),rgba(0, 0, 0, 0.9)), url(./assets/images/hospital-room.jpg.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    min-height: 80vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+
+}
+
+
+.book{
+    font-family: 'ui-sans-serif', system-ui, sans-serif;
+    color: #206e30;
+    font-size: 60px;
+    font-weight: 500;
+}
+
+
+#ease{
+    color: white;
+
+}
+
+#connecting{
+    margin-top: 10px;
+    font-size: 23px;
+    font-weight: 400;
+    color: white;
+}
+
+/* Book an appointment button */
+
+#appointment-button{
+    background-color: #206e30;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 40px;
+    margin-top: 1rem;
+}
+
+/* second-section */
+
+.second-section{
+    display: flex;
+    justify-content: center;
+}
+
+.second-section > div > img {
+    width: 140px;
+    height: 142px;
+}
+
+/* third section */
+.third-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about-third-section{
+    font-size: 29px;
+    font-weight: 700;
+    color: black;
+    margin-left: 3rem;
+}
+
+
+
+.third-section > div > img {
+    height: 520px;
+    width: 570px;
+}
+
+.third-section > div > button{
+    background-color: #206e30;
+    color: white;
+    padding: 1.2rem 2rem;
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 3rem;
+}
+
+#third-section-paragraph{
+    font-size: 20px;
+    font-weight: 400;
+    margin-left: 3rem;
+}
+
+
+.forth-section{
+    
+}
